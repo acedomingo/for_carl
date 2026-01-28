@@ -1,2 +1,4 @@
-# for_carl
-a game for carl
+# for carl
+a birthday gift for carl
+
+a slightly poor attempt of an mvc-architecture game. i will do more in the future with improvements hopefully...
