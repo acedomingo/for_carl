@@ -55,16 +55,16 @@ class Model:
         self._offset_checkpoints = [-20, 56, 395, 480, 743, 836, 1190, 1230, 1350, 1810]
 
         self._messages = [
-        ["hi bb", "its me", "the controls r like", "every other game ever", "theres no objective here", "just keep walking"],
-        ["i wanted to make", "a mario-type game", "but i was lowkey oopid..", "so.. we have this instead"],
-        ["oh?", "who's that? :0", "it's butchoy!!", "he doesn't talk much", "but its oki", "we love him"],
-        ["uh oh", "i sense evil.."],
-        ["that makes sense", "its mr boob & mr balls", "it seems like they have", "matters to discuss", "go near them n press enter"],
-        ["hmmm..", "i wonder whos next"],
-        ["oh!", "hamo peanut & booboo", "they also have", "things to say"],
-        ["its almost over", "uve had a long journey", "its time to rest"],
-        ["at the end of the day", "ill always be here", "waiting", "for u to come home",],
-        [ "happy 20th, carl", "i love you", ":)"]
+        ["test1a", "test1b"],
+        ["test"],
+        ["test"],
+        ["test"],
+        ["test"],
+        [test"],
+        ["test"],
+        ["test"],
+        ["test",],
+        [ "test", ":)"]
         ]
 
         self._current_message_index = 0
